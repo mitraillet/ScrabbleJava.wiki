@@ -62,8 +62,6 @@
 <p align="center">
     <img
         src="https://img4.hostingpics.net/pics/111232plateauScrabble.png"
-        height="333"
-        width="333"
         border="0"
     />
 </p>
