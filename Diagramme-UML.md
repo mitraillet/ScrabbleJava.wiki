@@ -1,0 +1,1 @@
+![](https://github.com/mitraillet/ScrabbleJava/blob/master/ScrabbleDiagram.png?raw=true)
