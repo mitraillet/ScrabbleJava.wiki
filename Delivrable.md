@@ -6,6 +6,8 @@
 
 ### Une classe complète
 
+* [Classe Fauconnier Simon](https://github.com/mitraillet/ScrabbleJava/blob/delivrable/3-ScrabbleClassCase-Fauconnier.zip)
 * [Classe Henriquet Steve](https://github.com/mitraillet/ScrabbleJava/blob/delivrable/3-ScrabbleClassLettre-Henriquet.7z)
 
 ### Présentation interface console
+* [Lien vers le code de l'interface en l'état](https://github.com/mitraillet/ScrabbleJava/blob/delivrable/Pr%C3%A9sentation%20Console%20-%20groupe%203.zip)
