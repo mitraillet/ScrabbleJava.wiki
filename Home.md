@@ -61,7 +61,7 @@
 </p>
 <p align="center">
     <img
-        src="https://img4.hostingpics.net/pics/111232plateauScrabble.png"
+        src="https://img15.hostingpics.net/pics/592320PlateauScrabble.png"
         border="0"
     />
 </p>
