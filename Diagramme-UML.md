@@ -1,1 +1,1 @@
-![](https://github.com/mitraillet/ScrabbleJava/blob/master/ScrabbleDiagram.png?raw=true)
+![](https://github.com/mitraillet/ScrabbleJava/blob/delivrable/ScrabbleDiagram.png?raw=true)
