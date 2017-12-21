@@ -5,6 +5,8 @@ Pour pouvoir lancer le jeu sur Mac, il suffit d'utiliser l'exécutable "Exécuta
 
 Sinon vous pouvez toujours lancé en console allant dans le dossier où se trouve le fichier "Scrabble.jar" et en tapant en console "java -jar Scrabble.jar". Il faut aussi bien vérifier que java se trouve sur votre ordinateur.
 
+Pour lancer l'application, vous devez définir qui sera le serveur et le client ensuite en console, suivez les instructions l'adresse IP du serveur sera fournit sur la console de l'ordinateur que vous avez défini comme étant le serveur.
+
 Mode de jeu similaire au véritable scrabble exception faite qu'il n'est jouable que par deux personnes.
 
 # Console
