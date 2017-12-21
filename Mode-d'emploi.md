@@ -1,8 +1,6 @@
 # Global
 Pour pouvoir lancer le jeu sur Windows, il suffit d'utiliser l'exécutable "Exécutable du Scrabble.bat" et de toujours avoir le fichier "Scrabble.jar" et le dossier "ressource" dans le même dossier que le fichier ".bat" et d'éviter de modifier les documents dans le dossier "ressources", à l'exception des ".psd", car cela entrainerait des problèmes d'affichages ou pire des problèmes lors de l'utilisations du jeu.
 
-Pour pouvoir lancer le jeu sur Mac, il suffit d'utiliser l'exécutable "Exécutable du Scrabble.sh" et de toujours avoir le fichier "Scrabble.jar" et le dossier "ressource" dans le même dossier que le fichier ".bat" et d'éviter de modifier les documents dans le dossier "ressources", à l'exception des ".psd", car cela entrainerait des problèmes d'affichages ou pire des problèmes lors de l'utilisations du jeu.
-
 Sinon vous pouvez toujours lancé en console allant dans le dossier où se trouve le fichier "Scrabble.jar" et en tapant en console "java -jar Scrabble.jar". Il faut aussi bien vérifier que java se trouve sur votre ordinateur.
 
 Pour lancer l'application, vous devez définir qui sera le serveur et le client ensuite en console, suivez les instructions l'adresse IP du serveur sera fournit sur la console de l'ordinateur que vous avez défini comme étant le serveur.
