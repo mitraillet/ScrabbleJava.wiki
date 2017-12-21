@@ -1,5 +1,9 @@
 # Global
-Mode d'emploi similaire au véritable scrabble exception faite qu'il n'est jouable que par deux personnes.
+Pour pouvoir lancer le jeu sur Windows, il suffit d'utiliser l'exécutable "Exécutable du Scrabble.bat" et de toujours avoir le fichier "Scrabble.jar" et le dossier "ressource" dans le même dossier que le fichier ".bat" et d'éviter de modifier les documents dans le dossier "ressources", à l'exception des ".psd", car cela entrainerait des problèmes d'affichages ou pire des problèmes lors de l'utilisations du jeu.
+
+Pour pouvoir lancer le jeu sur Mac, il suffit d'utiliser l'exécutable "Exécutable du Scrabble.sh" et de toujours avoir le fichier "Scrabble.jar" et le dossier "ressource" dans le même dossier que le fichier ".bat" et d'éviter de modifier les documents dans le dossier "ressources", à l'exception des ".psd", car cela entrainerait des problèmes d'affichages ou pire des problèmes lors de l'utilisations du jeu.
+
+Mode de jeu similaire au véritable scrabble exception faite qu'il n'est jouable que par deux personnes.
 
 # Console
 
@@ -19,4 +23,4 @@ Pour mélanger, cliquer sur le bouton échanger, vous aurez une nouvelle fenêtr
 
 Pour passer, il suffit de cliquer sur le bouton passer et de confimer dans la nouvelle fenêtre qui apparaitra.
 
-Quand vous possédez des jokers dans votre main, vous devez écrire le mot avec la lettre remplacé par un '?' et ensuite une zone de texte apparaitra où vous devez indiquer la lettre que le joker va prendre.
+Quand vous possédez des jokers dans votre main et que vous souhaitez les utiliser, vous devez écrire le mot avec la lettre remplacé par un '?' et ensuite une zone de texte apparaitra où vous devez indiquer la lettre que le joker va prendre.
